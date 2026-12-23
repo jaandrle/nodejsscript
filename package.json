@@ -1,6 +1,6 @@
 {
 	"name": "nodejsscript",
-	"version": "1.2.1",
+	"version": "1.2.2",
 	"author": "Jan Andrle <andrle.jan@centrum.cz>",
 	"license": "MIT",
 	"description": "A tool for writing better “one–file” scripts",
