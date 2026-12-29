@@ -38,6 +38,7 @@
 		}
 	},
 	"scripts": {
+		"test": "node test/xdg.test.js",
 		"build:doc": "bs/buld:doc.mjs",
 		"build:lint": "bs/buld:lint.mjs",
 		"build": "bs/buld.mjs"

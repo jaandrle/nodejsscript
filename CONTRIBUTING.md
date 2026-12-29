@@ -39,6 +39,8 @@ repo directory:
 ```bash
 $ npm ci
 ```
+Run the unit tests with `npm test`.
+
 There is `npm` task for generating documentation from TypeScript anotations:
 ```bash
 npm run build
